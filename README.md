@@ -18,7 +18,7 @@ it appeared.
 ## Quick start
 
 ```bash
-git clone https://github.com
+git clone https://github.com/llnkss1/creation-of-adam.git
 cd creation-of-adam
 pip install -r requirements.txt
 python creation_of_adam.py
