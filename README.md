@@ -18,8 +18,8 @@ it appeared.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-name>/creation-of-adam-ascii.git
-cd creation-of-adam-ascii
+git clone https://github.com
+cd creation-of-adam
 pip install -r requirements.txt
 python creation_of_adam.py
 ```
